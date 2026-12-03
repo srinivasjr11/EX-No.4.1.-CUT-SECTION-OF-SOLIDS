@@ -1,5 +1,5 @@
 # EX No.4.1. CUT SECTION OF SOLIDS
-## DATE:
+## DATE:10-11-2026
 
 ## AIM
 To create the solid model from given drawing and section the solid model
@@ -114,7 +114,8 @@ Step 7: Dimensioning and Finishing
 
 ## OUTPUT:
 
-<img width="982" height="650" alt="image" src="https://github.com/user-attachments/assets/be90a36d-0b86-41cb-8ad6-c22689611674" />
+<img width="1238" height="864" alt="image" src="https://github.com/user-attachments/assets/3bed1ec9-4308-4b29-9ce8-6c6609ce61a0" />
+
 
 
 ## RESULT:
