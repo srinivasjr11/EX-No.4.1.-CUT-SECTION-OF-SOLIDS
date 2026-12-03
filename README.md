@@ -81,6 +81,8 @@ Step 5: Draw the Sectional View
 7.	Apply uniform section hatching to the solid material cut by the section plane.
 8.	Do not hatch the holes, bores or empty spaces.
 9.	Use thin lines for hatching and thicker lines for visible outlines.
+
+    
 Step 6:Draw the isometric view
 1.	Draw the isometric axes: one vertical axis and two axes inclined at 30° to the horizontal.
 2.	Construct the base plate in isometric form using the dimensions from the orthographic views.
@@ -91,6 +93,8 @@ Step 6:Draw the isometric view
 7.	Show the two mounting holes on the base plate.
 8.	Draw all visible edges using continuous thick lines.
 9.	Remove unwanted construction lines and complete the isometric representation.
+
+    
 Step 7: Dimensioning and Finishing
 1.	Add the overall dimensions and individual feature dimensions.
 2.	Indicate the diameters of all circular features using the Ø symbol.
